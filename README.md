@@ -1,5 +1,7 @@
 EX-07 JavaScript Drawing Application
 
+Date:27-11-2026
+
 AIM:
 
 To design a web application to draw different Shapes using HTML5 Canvas and JavaScript.
@@ -113,6 +115,7 @@ PROGRAM
   </script>
 </body>
 </html>
+```
 
 OUTPUT
 
